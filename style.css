@@ -1,5 +1,5 @@
 /* ==========================================================
-   1. VARIABLES : COULEURS ET RÉGLAGES PRINCIPAUX
+1. VARIABLES : COULEURS ET RÉGLAGES PRINCIPAUX
    Change les couleurs du site ENTIER en modifiant ces lignes.
    ========================================================== */
 :root {
@@ -17,7 +17,7 @@
 }
 
 /* ==========================================================
-   2. STYLES DE BASE (reset + typographie)
+2. STYLES DE BASE (reset + typographie)
    ========================================================== */
 * {
     margin: 0;
@@ -60,7 +60,7 @@ ul {
 }
 
 /* ==========================================================
-   3. BARRE DE NAVIGATION
+3. BARRE DE NAVIGATION
    ========================================================== */
 .navbar {
     position: fixed;
@@ -138,7 +138,7 @@ ul {
 }
 
 /* ==========================================================
-   4. BOUTONS
+4. BOUTONS
    ========================================================== */
 .btn {
     display: inline-block;
@@ -187,7 +187,7 @@ ul {
 }
 
 /* ==========================================================
-   5. SECTION ACCUEIL (HERO)
+5. SECTION ACCUEIL (HERO)
    ========================================================== */
 .hero {
     min-height: 100vh;
@@ -231,7 +231,7 @@ ul {
 }
 
 /* ==========================================================
-   6. SECTIONS GÉNÉRALES (titres, espacements, grilles)
+6. SECTIONS GÉNÉRALES (titres, espacements, grilles)
    ========================================================== */
 .section {
     padding: 90px 0;
@@ -271,12 +271,16 @@ section[id] {
     gap: 24px;
 }
 
+.grid-2 {
+    grid-template-columns: repeat(2, 1fr);
+}
+
 .grid-3 {
     grid-template-columns: repeat(3, 1fr);
 }
 
 /* ==========================================================
-   7. CARTES (services, points forts, configs)
+7. CARTES (services, points forts, configs)
    ========================================================== */
 .card {
     background: var(--card);
@@ -316,7 +320,7 @@ section[id] {
 }
 
 /* ==========================================================
-   8. RÉALISATIONS (projets)
+8. RÉALISATIONS (projets)
    Les "images" sont des dégradés. Pour une vraie image, mets
    <img class="project-img"> dans le HTML (voir commentaire).
    ========================================================== */
@@ -362,7 +366,7 @@ section[id] {
 }
 
 /* ==========================================================
-   9. SECTION PC GAMING (étapes + configurations)
+9. SECTION PC GAMING (étapes + configurations)
    ========================================================== */
 .step {
     background: var(--card);
@@ -485,7 +489,7 @@ section[id] {
 }
 
 /* ==========================================================
-   10. SECTION CONTACT (formulaire + liens)
+10. SECTION CONTACT (formulaire + liens)
    ========================================================== */
 .contact-wrapper {
     display: grid;
@@ -572,7 +576,7 @@ section[id] {
 }
 
 /* ==========================================================
-   11. PIED DE PAGE
+11. PIED DE PAGE
    ========================================================== */
 .footer {
     background: #070d1a;
@@ -591,7 +595,7 @@ section[id] {
 }
 
 /* ==========================================================
-   12. RESPONSIVE (tablette et téléphone)
+12. RESPONSIVE (tablette et téléphone)
    ========================================================== */
 
 /* Tablette : les grilles passent à 2 colonnes */
@@ -634,6 +638,7 @@ section[id] {
         border-top: 1px solid var(--border);
     }
 
+    .grid-2,
     .grid-3 {
         grid-template-columns: 1fr;
     }
